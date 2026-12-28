@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Abhiyogyta! 👋
 
-<!--
-**Abhiyogyta/Abhiyogyta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Python Developer
 
-Here are some ideas to get you started:
+I'm a fresher passionate about Data Analysis, Python programming, and solving real-world problems using data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+
+- Excel: Intermediate
+- SQL: Intermediate
+- Python: Programming and Data Analysis
+- Power BI: Data Visualization and Dashboards
+
+📂 My Projects
+
+- 🏦 Banking Simulation Project (Python)
+- 📊 Excel Dashboard Projects
+- 🐍 Python Practice Projects
+
+🎯 Career Objective
+
+Looking for an opportunity as a Data Analyst or Python Developer where I can apply my technical skills and continue learning.
+
+📫 Connect With Me
+
+- LinkedIn: "My LinkedIn Profile" (https://www.linkedin.com/in/abhiyogyta-singh-366b63453)
+- GitHub: "Abhiyogyta" (https://github.com/Abhiyogyta)
+
+Thanks for visiting my profile! 😊
